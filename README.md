@@ -21,9 +21,9 @@ Neste projeto, eu analiso o histórico do **Programa de Gestão e Desempenho (PG
 
 ## Contexto e Motivação
 
-### Da Preparação para a Dataprev ao Desafio Público
+### A Infraestrutura Previdenciária e o Desafio Público
 
-Desenvolvi este projeto como peça central de portfólio em Engenharia e Análise de Dados, inspirado pelo processo seletivo de estágio da **Dataprev** (Empresa de Tecnologia e Informações da Previdência). Ao estudar a atuação da empresa pública (que, segundo a própria Dataprev, mantém e paga cerca de **39 milhões de benefícios previdenciários e assistenciais por mês** ([Dataprev, posição de agosto/2023](https://semanadeinovacao.enap.gov.br/images/patrocinadores/dataprev/dataprev.pdf))), passei a pesquisar o ecossistema da previdência social e me deparei com um de seus temas mais críticos: o **represamento de requerimentos e as filas de espera do INSS**.
+Desenvolvi este projeto como um estudo aprofundado em Engenharia e Análise de Dados sobre o ecossistema de tecnologia da previdência social brasileira, operado pela **Dataprev** (Empresa de Tecnologia e Informações da Previdência). A empresa pública mantém e viabiliza a folha de pagamento de cerca de **39 milhões de benefícios previdenciários e assistenciais por mês** ([Dataprev, posição de agosto/2023](https://semanadeinovacao.enap.gov.br/images/patrocinadores/dataprev/dataprev.pdf)). Nesse ambiente de alta criticidade e escala nacional, uma das principais dores públicas e institucionais reside no **represamento de requerimentos e nas filas de espera do INSS**.
 
 ### O Cenário Real: As Filas do INSS
 
