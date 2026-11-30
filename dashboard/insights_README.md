@@ -1,155 +1,128 @@
 # Insights Executivos do Dashboard - Acompanhamento PGD / INSS
 
-> **Relatório Analítico Gerado Automaticamente por Inteligência Artificial (Google Gemini - gemini-3.6-flash)**  
-> **Última Atualização:** 23/11/2026 às 20:56  
+> **Relatório Analítico Gerado Automaticamente por Inteligência Artificial (Google Gemini - gemini-3.5-flash-lite)**  
+> **Última Atualização:** 30/11/2026 às 22:01  
 > *Diagnóstico executivo sintetizado de forma autônoma a partir dos microdados oficiais tratados do PGD/INSS.*
 
 ---
 
-> **Nota Metodológica & Governança**: Este relatório executivo sintetiza o monitoramento contínuo do Programa de Gestão e Desempenho (PGD) do INSS, estruturado a partir da extração e consolidação analítica de dados em formato de alto desempenho (*Parquet*). A série temporal abrange 35 competências contínuas, de outubro de 2023 a agosto de 2026. Em estrita observância à Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 - LGPD), todas as informações relativas aos servidores foram submetidas a processos de pseudonimização via criptografia *HMAC-SHA256*, garantindo auditabilidade sem exposição de dados pessoais sensíveis.
+> **Nota Metodológica & Governança**: Este relatório consolida os dados extraídos diretamente da base oficial em formato Parquet, cobrindo o período de 10/2023 a 10/2026 (37 competências). Para garantir a integridade analítica e a rastreabilidade, os registros foram submetidos a algoritmos de hash criptográfico (HMAC-SHA256). O tratamento de dados pessoais obedece rigorosamente às diretrizes da Lei Geral de Proteção de Dados (Lei nº 13.709/2018 - LGPD), garantindo a anonimização dos servidores auditados.
 
 ---
 
 ## Resumo Rápido da Série Histórica
 
-O acompanhamento acumulado ao longo dos 35 meses de monitoramento revela a consolidação do PGD como o principal modelo estruturante da força de trabalho da autarquia. A base histórica consolida os seguintes marcos operacionais:
+O acompanhamento contínuo do Programa de Gestão e Desempenho (PGD) do INSS ao longo de 37 competências revela uma estrutura de governança de pessoas robusta e capilarizada. Os principais indicadores da série histórica demonstram:
 
-- **Universo de Servidores Acompanhados**: 22.200 servidores registrados na série histórica.
-- **Volume Acumulado de Atos de Designação**: 652.788 atos formais editados.
-- **Média Mensal de Designações**: 18.651 atos/mês, demonstrando alta rotatividade administrativa e renovação contínua de planos de trabalho.
-- **Diversificação de Programas**: 26 programas de gestão ativos e regulamentados.
-- **Densidade de Vínculos**: Média de 2,06 vínculos por servidor ao longo da série, respeitando o limite teto operacional de 12 vínculos por indivíduo.
+- **Total de servidores acompanhados no histórico:** 22.217
+- **Volume total de atos de designação:** 697.284
+- **Média mensal de designações:** 18.846
+- **Programas de gestão ativos:** 26
+- **Média de vínculos por servidor:** 2.08 (com teto máximo registrado de 12 vínculos)
 
 ---
 
-## Destaques da Última Competência (08/2026 vs. 07/2026)
+## Destaques da Última Competência (10/2026 vs. 09/2026)
 
-O comparativo entre a última competência (08/2026) e a imediatamente anterior (07/2026) aponta estabilidade operacional com viés de expansão residual no engajamento:
+A análise comparativa entre a competência atual (10/2026) e a imediatamente anterior (09/2026) evidencia estabilidade no efetivo pactuado e variações pontuais nas movimentações de pessoal:
 
-- **Força de Trabalho Designada (Plano Ativo)**: Atingiu **17.585** servidores em 08/2026, ante **17.545** em 07/2026, representando uma variação positiva MoM de **+0,23%**.
-- **Servidores Não Designados**: Registrou **4.615** servidores em 08/2026 versus **4.592** no mês anterior (+0,50%), mantendo a margem de contingente fora de pactuação temporária dentro dos padrões normativos.
-- **Desligamentos do Programa**: Redução total na movimentação de saída, passando de 42 servidores desligados em 07/2026 para **0** desligamentos em 08/2026 (variação de **-100,00%**).
-- **Avanço do Teletrabalho**: A força pactuada em regime não presencial (Remoto + Semipresencial) somou **9.311** servidores (52,9% do total pactuado), apresentando variação MoM de **+0,62%**.
-- **Regime Presencial**: Contabilizou **8.274** servidores pactuados (47,1% do total de designados).
+- **Servidores Designados (Plano Ativo):** 17.491 frente a 17.524 no mês anterior (Variação MoM de -0,19%).
+- **Servidores Não Designados:** 4.683 frente a 4.662 (Variação MoM de +0,45%).
+- **Servidores Desligados no mês:** 43 frente a 35 (Variação MoM de +22,86%).
+- **Modalidade Teletrabalho (Remoto + Semipresencial):** 9.287 servidores, representando 53,0% do efetivo pactuado, com variação MoM de -0,19%.
+- **Modalidade Presencial:** 8.250 servidores, correspondendo a 47,0% do efetivo.
 
 ---
 
 ## Análise Detalhada dos 6 Eixos do Painel
 
-### Eixo 1: Visão Geral e Estrutura Macro do Programa
-
+### Eixo 1: Visão Geral e Macroindicadores
 ![Visão Geral](imagens/visao_geral_dashboard.png)
-
-A análise macroscópica ratifica que a grande maioria da força de trabalho acompanhada (79,2%) encontra-se ativamente vinculada a planos de trabalho do PGD, enquanto 20,8% (4.615 servidores) permanecem sem designação ativa no mês de agosto de 2026. A ausência de desligamentos formais no mês de referência aponta para um período de manutenção e continuidade dos pactos vigentes, sem descontinuidades administrativas abruptas.
-
----
+O panorama geral demonstra a consolidação do PGD como ferramenta central de gestão de capacidade operativa. A relação entre servidores designados e não designados mantém um patamar de estabilidade, ao passo que o monitoramento do teto de vínculos (média de 2,08 por servidor, alcançando o limite de 12) assegura a aderência às normas de acumulação e dedicação pactuada.
 
 ### Eixo 2: Distribuição por Modalidades de Trabalho
-
 ![Modalidades de Trabalho](imagens/modalidades_dashboard.png)
-
-A distribuição das designações ativas por modalidade operacional revela a preponderância das atividades executadas fora das dependências físicas tradicionais, embora o trabalho presencial mantenha fatia expressiva na composição institucional.
+A distribuição do efetivo na última competência reflete o equilíbrio entre o atendimento presencial indispensável às unidades da autarquia e as entregas em regime de teletrabalho.
 
 | Modalidade | Designações no Mês | Proporção no Mês |
 | :--- | :---: | :---: |
-| **Presencial** | 8.286 | 47.1% |
-| **Remoto** | 8.067 | 45.8% |
-| **Semipresencial** | 1.245 | 7.1% |
+| **Presencial** | 8.266 | 47,1% |
+| **Remoto** | 8.059 | 45,9% |
+| **Semipresencial** | 1.233 | 7,0% |
 
-O arranjo Remoto (45,8%) somado ao Semipresencial (7,1%) consolida a modalidade de Teletrabalho como maioria absoluta (52,9%). O baixo percentual de adesão ao modelo Semipresencial aponta para uma escolha institucional por polos mais definidos (integralmente presencial ou integralmente remoto).
-
----
-
-### Eixos 3 e 4: Programas de Gestão e Ciclo de Duração Média
-
+### Eixos 3 e 4: Programas de Gestão e Duração Média
 ![Programas de Gestão](imagens/programas_dashboard.png)
+Os programas de gestão dividem-se entre iniciativas de alta durabilidade voltadas à governança e programas de grande volume operacional.
 
-A análise dos 26 programas ativos evidencia uma clara dicotomia entre planos focados em governança/controle de longo prazo e planos operacionais vinculados a ciclos periódicos de análise de processos.
-
-#### Duração Média por Programa
-
+**Tabela de Duração Média por Programa:**
 | Sigla do Programa | Duração Média (Dias) | Perfil de Gestão |
 | :--- | :---: | :--- |
-| **PG-ACS** | **1101 dias** | Governança / Controle / Estratégico |
+| **PG-ACS** | **1.101 dias** | Governança / Controle / Estratégico |
 | **PG-DTI** | **911 dias** | Governança / Controle / Estratégico |
 | **CES1** | **887 dias** | Governança / Controle / Estratégico |
 | **ATEND_ACGREVE** | **870 dias** | Governança / Controle / Estratégico |
-| **DIR_CENTRAL1** | **729 dias** | Operacional / Ciclos Periódicos |
-| **CEAB1** | **706 dias** | Operacional / Ciclos Periódicos |
+| **DIR_CENTRAL1** | **727 dias** | Operacional / Ciclos Periódicos |
+| **CEAB1** | **702 dias** | Operacional / Ciclos Periódicos |
 
-#### Concentração de Servidores nos Principais Programas
-
+**Tabela de Top Programas por Volume:**
 | Programa | Volume |
 | :--- | :---: |
-| **PROGRAMA DA CEAB I** | 6,777 servidores |
-| **PROGRAMA DAS SUPERINTENDÊNCIAS - PGD** | 4,573 servidores |
-| **PROGRAMA DAS UNIDADES DE ATENDIMENTO - PT 1800** | 3,079 servidores |
-| **PROG. PRESENCIAL 6H + PONTUAÇÃO** | 1,976 servidores |
-| **PROGRAMA DAS ÁREAS DA DIREÇÃO CENTRAL** | 995 servidores |
+| **PROGRAMA DA CEAB I** | 6.685 servidores |
+| **PROGRAMA DAS SUPERINTENDÊNCIAS - PGD** | 4.571 servidores |
+| **PROGRAMA DAS UNIDADES DE ATENDIMENTO - PT 1800** | 3.111 servidores |
+| **PROG. PRESENCIAL 6H + PONTUAÇÃO** | 1.952 servidores |
+| **PROGRAMA DAS ÁREAS DA DIREÇÃO CENTRAL** | 1.015 servidores |
 
-O **PROGRAMA DA CEAB I** absorve a maior fatia da força de trabalho (6.777 servidores), alinhando-se à estratégia central da autarquia de mitigar o passivo de processos de reconhecimento de direitos.
-
----
-
-### Eixo 5: Alocação Por Lotações e Unidades Administrativas
-
+### Eixo 5: Concentração por Lotações
 ![Lotações](imagens/lotacoes_dashboard.png)
+A distribuição da força de trabalho por unidades organizacionais evidencia a concentração de servidores em áreas de suporte estratégico, orçamento, finanças e análise de direitos.
 
-A alocação de pessoal pactuado reflete a dupla exigência do INSS: suporte corporativo estratégico e capacidade operacional na análise de demandas judiciais e concessão de benefícios.
-
+**Tabela de Top Lotações:**
 | Lotação | Volume |
 | :--- | :---: |
 | **COORDENACAO DE GESTAO DE ORCAMENTO, FINANCAS E LOGISTICA** | 749 servidores |
-| **COORDENACAO DE GESTAO DE PESSOAS** | 747 servidores |
-| **SECAO DE ANALISE DE RECONHECIMENTO DE DIREITOS** | 656 servidores |
-| **SECAO DE ATENDIMENTO DE DEMANDAS JUDICIAIS** | 607 servidores |
-| **SERVICO DE GERENCIAMENTO DE BENEFICIOS** | 552 servidores |
+| **COORDENACAO DE GESTAO DE PESSOAS** | 746 servidores |
+| **SECAO DE ANALISE DE RECONHECIMENTO DE DIREITOS** | 655 servidores |
+| **SECAO DE ATENDIMENTO DE DEMANDAS JUDICIAIS** | 608 servidores |
+| **SERVICO DE GERENCIAMENTO DE BENEFICIOS** | 551 servidores |
 
-Unidades sistêmicas centrais, como a Coordenação de Gestão de Orçamento, Finanças e Logística (749) e a Coordenação de Gestão de Pessoas (747), sustentam elevados contingentes pactuados, garantindo a retaguarda administrativa para as seções operacionais finalísticas.
-
----
-
-### Eixo 6: Dinâmica e Volume nas Linhas de Trabalho
-
+### Eixo 6: Distribuição por Linhas de Trabalho
 ![Linhas de Trabalho](imagens/linhas_trabalho_dashboard.png)
+As linhas de trabalho detalham o direcionamento operacional da força de trabalho, com forte ênfase nas centrais de análise de reconhecimento de direitos e nas superintendências regionais.
 
-A distribuição da força produtiva por linhas de trabalho destaca o protagonismo regional das Centrais de Análise de Benefícios e Unidades de Atendimento, com ênfase na Região Nordeste (SRNE) e Sudeste 1 (SRSE1).
-
+**Tabela de Top Linhas de Trabalho:**
 | Linha de Trabalho | Volume |
 | :--- | :---: |
-| **Linha de Trabalho - Unidades de Atendimento SRNE** | 1,873 servidores |
-| **Central de Análise de Benefícios de Reconhecimento de Direitos SRNE** | 1,695 servidores |
-| **Superintendência Regional Nordeste** | 1,640 servidores |
-| **Linha de Trabalho - Unidades de Atendimento SRSE1** | 1,390 servidores |
-| **Central de Análise de Benefícios de Reconhecimento de Direitos SRSE1** | 1,173 servidores |
-
-A Superintendência Regional Nordeste concentra as maiores linhas de trabalho do país em termos absolutos, totalizando mais de 5.200 servidores engajados diretamente em suas linhas operacionais.
+| **Linha de Trabalho - Unidades de Atendimento SRNE** | 1.863 servidores |
+| **Central de Análise de Benefícios de Reconhecimento de Direitos SRNE** | 1.689 servidores |
+| **Superintendência Regional Nordeste** | 1.649 servidores |
+| **Linha de Trabalho - Unidades de Atendimento SRSE1** | 1.400 servidores |
+| **Central de Análise de Benefícios de Reconhecimento de Direitos SRSE1** | 1.173 servidores |
 
 ---
 
 ## Auditoria de Vínculos & Conformidade LGPD
 
 ![Auditoria LGPD](imagens/lgpd_dashboard.png)
-
-A análise de integridade cadastral e conformidade normativa monitora a densidade de pactuações por servidor, visando mitigar sobrecargas de trabalho ou inconsistências de multiplano. A média do órgão situa-se em **2,06 vínculos por servidor**, bem abaixo do limite regulamentar teto de 12 designações.
+O monitoramento de múltiplos vínculos ativos por servidor é uma diretriz essencial de conformidade. A tabela abaixo apresenta a listagem anonimizada dos servidores com maior concentração de designações ao longo do histórico avaliado, em estrito cumprimento à Lei nº 13.709/2018 (LGPD).
 
 | Servidor (Código LGPD) | Total Designações | Designações / Mês | Meses Observados |
 | :---: | :---: | :---: | :---: |
-| `USR-FFB5C436` | **12** | 0.36 | 33 |
-| `USR-AAD51E3A` | **12** | 0.35 | 34 |
-| `USR-79379680` | **10** | 0.29 | 35 |
-| `USR-EE5D9946` | **9** | 0.28 | 32 |
-| `USR-360E60E9` | **9** | 0.26 | 35 |
-| `USR-DDAE3965` | **9** | 0.26 | 34 |
-| `USR-A81A7AAA` | **9** | 0.28 | 32 |
-| `USR-2F46A017` | **8** | 0.26 | 31 |
-
-Os registros apontam que apenas dois servidores (`USR-FFB5C436` e `USR-AAD51E3A`) atingiram o teto normativo de 12 designações ao longo de 33 e 34 meses observados, mantendo uma média ponderada de ~0,35 designações por mês. Essa taxa é compatível com a renovação regular de planos curtos ou repactuações de metas.
+| `USR-AAD51E3A` | **12** | 0,33 | 36 |
+| `USR-FFB5C436` | **12** | 0,34 | 35 |
+| `USR-79379680` | **10** | 0,27 | 37 |
+| `USR-A81A7AAA` | **9** | 0,26 | 34 |
+| `USR-DDAE3965` | **9** | 0,25 | 36 |
+| `USR-EE5D9946` | **9** | 0,26 | 34 |
+| `USR-360E60E9` | **9** | 0,24 | 37 |
+| `USR-40746377` | **8** | 0,23 | 35 |
 
 ---
 
 ## Recomendações Executivas para o Próximo Ciclo
 
-1. **Revisão e Padronização do Modelo Semipresencial**: Tendo em vista que apenas 7,1% das designações adotam o formato Semipresencial, recomenda-se à Diretoria de Gestão de Pessoas avaliar os critérios de adesão a esta modalidade, identificando se há barreiras operacionais ou se a preferência pelo modelo integralmente remoto (45,8%) atende satisfatoriamente às demandas das Unidades de Atendimento.
-2. **Harmonização Prazos dos Programas Estratégicos vs. Operacionais**: Recomenda-se calibrar a duração dos planos de trabalho dos programas de governança (ex: PG-ACS com 1.101 dias e PG-DTI com 911 dias) com revisões intermediárias obrigatórias a cada 180 dias, alinhando a vigência de longo prazo ao acompanhamento dinâmico de entregas praticado na CEAB (706 dias).
-3. **Monitoramento Cautelar do Teto de Vínculos**: Instituir alertas automáticos no sistema de gestão para servidores que atingirem 10 ou mais vínculos acumulados na série (como `USR-79379680`, `USR-FFB5C436` e `USR-AAD51E3A`), prevenindo eventuais duplicidades de metas ou inconsistências na apuração da força de trabalho alocada.
+Com base nos dados consolidados e nas variações observadas na competência 10/2026, recomendam-se as seguintes ações estratégicas para a alta gestão:
+
+1. **Revisão e Monitoramento de Vínculos Múltiplos:** Dado o registro de servidores com até 12 designações acumuladas ao longo da série histórica, sugere-se a implementação de travas preventivas e auditorias periódicas automatizadas para mitigar riscos de sobrecarga de atribuições e assegurar a compatibilidade da dedicação horária.
+2. **Otimização da Alocação nas Centrais de Análise (CEAB):** Frente à alta concentração de servidores nas linhas de trabalho voltadas ao reconhecimento de direitos (SRNE e SRSE1), recomenda-se avaliar a redistribuição dinâmica de metas e capacidade operacional para equalizar os estoques de processos pendentes entre as superintendências regionais.
+3. **Acompanhamento da Dinâmica de Desligamentos:** Embora o quantitativo de desligamentos no mês (43 servidores) represente uma fração reduzida do efetivo total, a variação MoM de +22,86% indica a necessidade de monitoramento preventivo por parte das coordenações de gestão de pessoas para reposição tempestiva e manutenção da continuidade dos planos de trabalho ativos.
