@@ -18,25 +18,15 @@ table insights_historico_powerbi
 		annotation UnderlyingDateTimeDataType = Date
 
 	column competencia_mes_ano
-		dataType: dateTime
-		formatString: MM/yyyy
+		dataType: string
 		lineageTag: 2d5c1c50-2943-4642-b1dc-1d91bbfa3847
 		summarizeBy: none
 		sourceColumn: competencia_mes_ano
 		sortByColumn: competencia
 
-		variation Variation
-			isDefault
-			relationship: e556e21a-50e3-41cf-9f9c-a9c05e428a41
-			defaultHierarchy: LocalDateTable_a89fac74-1c86-4cfc-9996-ca5c8705f556.'Hierarquia de datas'
-
 		changedProperty = SortByColumn
 
 		annotation SummarizationSetBy = Automatic
-
-		annotation UnderlyingDateTimeDataType = Date
-
-		annotation PBI_FormatHint = {"isCustom":true}
 
 	column servidores_plano_ativo
 		dataType: int64
@@ -48,10 +38,9 @@ table insights_historico_powerbi
 		annotation SummarizationSetBy = Automatic
 
 	column servidores_plano_ativo_fmt
-		dataType: int64
-		formatString: 0
+		dataType: string
 		lineageTag: f2830777-7988-400f-9796-f3437d7b2d9d
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: servidores_plano_ativo_fmt
 
 		annotation SummarizationSetBy = Automatic
@@ -67,14 +56,12 @@ table insights_historico_powerbi
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	column variacao_mensal_mom_fmt
-		dataType: double
+		dataType: string
 		lineageTag: cc6b4c69-d85f-429e-9b52-e648e312f7a8
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: variacao_mensal_mom_fmt
 
 		annotation SummarizationSetBy = Automatic
-
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	column adesao_teletrabalho_pct
 		dataType: double
@@ -87,14 +74,12 @@ table insights_historico_powerbi
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	column adesao_teletrabalho_fmt
-		dataType: double
+		dataType: string
 		lineageTag: 1b35a4eb-c240-401a-a196-11d2da049923
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: adesao_teletrabalho_fmt
 
 		annotation SummarizationSetBy = Automatic
-
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	column adesao_remoto_pct
 		dataType: double
@@ -107,14 +92,12 @@ table insights_historico_powerbi
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	column adesao_remoto_fmt
-		dataType: double
+		dataType: string
 		lineageTag: 20515ac6-0839-485f-a70d-220a49cdedbb
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: adesao_remoto_fmt
 
 		annotation SummarizationSetBy = Automatic
-
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	column motor_analise_ia
 		dataType: string
@@ -162,10 +145,11 @@ table insights_historico_powerbi
 		source =
 				let
 				    Fonte = PostgreSQL.Database("ep-sparkling-truth-acui7jst-pooler.sa-east-1.aws.neon.tech", "neondb"),
-				    public_insights_historico_powerbi = Fonte{[Schema="public",Item="insights_historico_powerbi"]}[Data],
-				    #"Tipo Alterado" = Table.TransformColumnTypes(public_insights_historico_powerbi,{{"competencia", type date}, {"competencia_mes_ano", type date}, {"servidores_plano_ativo", Int64.Type}, {"servidores_plano_ativo_fmt", Int64.Type}, {"variacao_mensal_mom", type number}, {"variacao_mensal_mom_fmt", Percentage.Type}, {"adesao_teletrabalho_pct", type number}, {"adesao_teletrabalho_fmt", Percentage.Type}, {"adesao_remoto_pct", type number}, {"adesao_remoto_fmt", Percentage.Type}, {"motor_analise_ia", type text}, {"diagnostico_executivo", type text}, {"principais_movimentacoes_mom", type text}, {"matriz_alertas_recomendacoes", type text}})
+				    #"Tipo Alterado" = Fonte{[Schema="public",Item="insights_historico_powerbi"]}[Data]
 				in
 				    #"Tipo Alterado"
 
 	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegação
 

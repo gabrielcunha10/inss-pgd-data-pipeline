@@ -33,11 +33,6 @@ relationship 87ae5a46-4099-4b0b-a717-33eba543289b
 	fromColumn: insights_historico_powerbi.competencia
 	toColumn: LocalDateTable_ef0c5e8c-dd64-45b5-93e4-0d43c5be9224.Date
 
-relationship e556e21a-50e3-41cf-9f9c-a9c05e428a41
-	joinOnDateBehavior: datePartOnly
-	fromColumn: insights_historico_powerbi.competencia_mes_ano
-	toColumn: LocalDateTable_a89fac74-1c86-4cfc-9996-ca5c8705f556.Date
-
 relationship cb9d4ff7-73b1-08d2-2db8-dfad39a3c3e7
 	crossFilteringBehavior: bothDirections
 	fromColumn: fato_designacoes.competencia
