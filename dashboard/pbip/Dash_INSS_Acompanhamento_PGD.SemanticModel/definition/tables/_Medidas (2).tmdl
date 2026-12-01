@@ -315,8 +315,8 @@ table '_Medidas (2)'
 
 	measure Card2_Variacao_MoM = ```
 			
-			VAR VarNum = SELECTEDVALUE(insights_historico_powerbi[variacao_mensal_mom_fmt])
-			VAR VarFormatado = FORMAT(VarNum, "+0.00%;-0.00%;0.00%")
+			VAR VarNum = SELECTEDVALUE(insights_historico_powerbi[variacao_mensal_mom])
+			VAR VarFormatado = FORMAT(VarNum / 100, "+0.00%;-0.00%;0.00%")
 			RETURN
 			SWITCH(
 			    TRUE(),
@@ -330,7 +330,7 @@ table '_Medidas (2)'
 
 	measure Cor_Card2_Variacao_MoM = ```
 			
-			VAR VarNum = SELECTEDVALUE(insights_historico_powerbi[variacao_mensal_mom_fmt])
+			VAR VarNum = SELECTEDVALUE(insights_historico_powerbi[variacao_mensal_mom])
 			RETURN
 			SWITCH(
 			    TRUE(),
@@ -351,15 +351,15 @@ table '_Medidas (2)'
 			        ALL(insights_historico_powerbi),
 			        insights_historico_powerbi[competencia] < CompAtual
 			    )
-			VAR Atual = SELECTEDVALUE(insights_historico_powerbi[adesao_teletrabalho_fmt])
+			VAR Atual = SELECTEDVALUE(insights_historico_powerbi[adesao_teletrabalho_pct])
 			VAR Anterior = 
 			    CALCULATE(
-			        MAX(insights_historico_powerbi[adesao_teletrabalho_fmt]),
+			        MAX(insights_historico_powerbi[adesao_teletrabalho_pct]),
 			        ALL(insights_historico_powerbi),
 			        insights_historico_powerbi[competencia] = CompAnterior
 			    )
 			VAR Dif = Atual - Anterior
-			VAR ValorFormatado = FORMAT(Atual, "0.0%")
+			VAR ValorFormatado = FORMAT(Atual / 100, "0.0%")
 			RETURN
 			SWITCH(
 			    TRUE(),
@@ -381,10 +381,10 @@ table '_Medidas (2)'
 			        ALL(insights_historico_powerbi),
 			        insights_historico_powerbi[competencia] < CompAtual
 			    )
-			VAR Atual = SELECTEDVALUE(insights_historico_powerbi[adesao_teletrabalho_fmt])
+			VAR Atual = SELECTEDVALUE(insights_historico_powerbi[adesao_teletrabalho_pct])
 			VAR Anterior = 
 			    CALCULATE(
-			        MAX(insights_historico_powerbi[adesao_teletrabalho_fmt]),
+			        MAX(insights_historico_powerbi[adesao_teletrabalho_pct]),
 			        ALL(insights_historico_powerbi),
 			        insights_historico_powerbi[competencia] = CompAnterior
 			    )

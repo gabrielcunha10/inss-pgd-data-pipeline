@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "403bcf7a82d31737a325",
   "position": {
     "x": 726.98557327258925,
@@ -23,11 +23,11 @@
                       "Entity": "insights_historico_powerbi"
                     }
                   },
-                  "Property": "Competencia_Exibicao"
+                  "Property": "Competencia_Slicer"
                 }
               },
-              "queryRef": "insights_historico_powerbi.Competencia_Exibicao",
-              "nativeQueryRef": "Competencia_Exibicao",
+              "queryRef": "insights_historico_powerbi.Competencia_Slicer",
+              "nativeQueryRef": "Competencia_Slicer",
               "active": true
             }
           ]
@@ -43,7 +43,7 @@
                     "Entity": "insights_historico_powerbi"
                   }
                 },
-                "Property": "Competencia_Exibicao"
+                "Property": "Competencia_Slicer"
               }
             },
             "direction": "Descending"
@@ -97,7 +97,7 @@
                                   "Source": "i"
                                 }
                               },
-                              "Property": "Competencia_Exibicao"
+                              "Property": "Competencia_Slicer"
                             }
                           }
                         ],
@@ -105,7 +105,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'Competência: 08/2026'"
+                                "Value": "'Competência: Mais Recente'"
                               }
                             }
                           ]
@@ -367,5 +367,23 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "b5e0f139f42d4cec9b89",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "insights_historico_powerbi"
+              }
+            },
+            "Property": "Competencia_Slicer"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
   }
 }
